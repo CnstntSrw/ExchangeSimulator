@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="AlphaServer/AlphaServer.csproj" />
+  <Project Path="BetaServer/BetaServer.csproj" />
+  <Project Path="ExchangeCore/ExchangeCore.csproj" />
+  <Project Path="GammaServer/GammaServer.csproj" />
+</Solution>
